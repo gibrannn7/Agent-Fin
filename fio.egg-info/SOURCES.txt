@@ -1,0 +1,8 @@
+README.md
+pyproject.toml
+app/main.py
+fio.egg-info/PKG-INFO
+fio.egg-info/SOURCES.txt
+fio.egg-info/dependency_links.txt
+fio.egg-info/requires.txt
+fio.egg-info/top_level.txt
